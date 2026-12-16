@@ -1,5 +1,7 @@
 # Where the lifeboats go
 
+The [v3 Zenodo archive](https://zenodo.org/records/25308932) contains a reduced station table and the analysis and figure scripts. Directory fields, coordinates and the web map payload are omitted from the download. See LICENCES.md for the source terms.
+
 > **Sources and reuse** · Contains Open Data licensed under the GIS Open Data Licence. The Royal National Lifeboat Institution supplies the launch and station data. The study includes station attributes, an estimated point for Chiswick and aggregate launch results. No individual launch records are included. CC BY 4.0 covers Tristan Hotham’s original contributions where he holds the rights. Source material keeps its own terms. Original code is under MIT. See [LICENCES.md](LICENCES.md). [Launch terms](https://www.arcgis.com/home/item.html?id=7fe0801fbf6147cb8053050316f15631) · [Station terms](https://www.arcgis.com/home/item.html?id=7dad2e58254345c08dfde737ec348166)
 
 Distance, timing and station workload in 45,673 RNLI lifeboat launches, 2021 to 2025, from 238 stations in the UK, Ireland, the Isle of Man and the Channel Islands.
@@ -7,7 +9,7 @@ Distance, timing and station workload in 45,673 RNLI lifeboat launches, 2021 to 
 By Dr Tristan Hotham, Independent researcher, 2026.
 
 Interactive page: https://maps.tristanhotham.com/lifeboat-launches/
-Paper: https://doi.org/10.5281/zenodo.24104520
+Paper: https://doi.org/10.5281/zenodo.24104519
 Blog post: https://blog.tristanhotham.com/2026/10/31/lifeboat-launches/
 Code and data: https://github.com/Tristan-Hotham/lifeboat-launches
 
@@ -71,7 +73,7 @@ See the source terms and reuse notice above.
 
 ## Citation
 
-Hotham, T. (2026). Where the Lifeboats Go: Distance, Timing and Station Workload in RNLI Lifeboat Launches, 2021 to 2025. Zenodo. https://doi.org/10.5281/zenodo.24104520
+Hotham, T. (2026). Where the Lifeboats Go: Distance, Timing and Station Workload in RNLI Lifeboat Launches, 2021 to 2025. Zenodo. https://doi.org/10.5281/zenodo.24104519
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
 
