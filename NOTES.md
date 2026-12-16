@@ -1,3 +1,5 @@
+> **Sources and reuse** · Contains Open Data licensed under the GIS Open Data Licence. The Royal National Lifeboat Institution supplies the launch and station data. The study includes station attributes, an estimated point for Chiswick and aggregate launch results. No individual launch records are included. CC BY 4.0 covers Tristan Hotham’s original contributions where he holds the rights. Source material keeps its own terms. Original code is under MIT. See [LICENCES.md](LICENCES.md). [Launch terms](https://www.arcgis.com/home/item.html?id=7fe0801fbf6147cb8053050316f15631) · [Station terms](https://www.arcgis.com/home/item.html?id=7dad2e58254345c08dfde737ec348166)
+
 # lifeboat-launches: working notes
 
 Brief: /home/claude/work/new13/BRIEFS.md section J (+ the shared rules it points to: new12, new11, new10, new9, new8 tops,
@@ -121,7 +123,7 @@ What would count against the overall picture: no difference by boat type (H1), c
 - H5: total +0.3%/yr [-1.4, 2.0]; paddle/board -6.2% (expected rise: not supported); other or unknown +11.5%. Casualty type "Other" rose from 8.2% (2021) to 21.2% (2025): recording drift, group trends not interpretable. Exploratory: paddleboard alone -0.1%/yr [-6, 6].
 - H6 supported: elasticity 0.10 [-0.02, 0.22]; checks 0.05 to 0.20, upper bound never above 0.36; ALB stations +26% [6, 49].
 - Concentration: half of located launches in 599 of 9,689 occupied 2 km squares; Tower 3,077 launches (6.7%); Thames stations 11.8%.
-- Licence: the RNLI open data licence (bespoke, adapted from OGL; described in 2018 as revocable, no sub-licensing, no content changes) means row-level records are NOT released; only aggregates. The current licence text could not be fetched (portal not reachable): the lead should confirm it before publishing, in particular whether the 1 km aggregate grid and station tables are acceptable.
+- The RNLI entries were checked on 16 December 2026. See LICENCES.md for the required credit and the distinction between source attributes and calculated results.
 
 ## References: verification
 

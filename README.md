@@ -1,13 +1,6 @@
 # Where the lifeboats go
 
-> **Data sources and reuse**
->
-> Contains Open Data licensed under the GIS Open Data Licence. The Royal National Lifeboat Institution supplies the launch and station records under its own terms. The study counts launches and reports model estimates. Its analysis excludes nine training launches from 45,682 records, adjusts 135 longitude signs and omits 23 implausible positions from mapping and distance calculations. These analytical decisions are the author’s. Obtain the source records directly from the RNLI.
->
-> The CC BY 4.0 licence covers the author’s original contributions only, to the extent the author holds the rights. Third-party material keeps its own terms. The author’s original code is available under MIT.
->
-> [Source 1](https://www.arcgis.com/home/item.html?id=7fe0801fbf6147cb8053050316f15631) · [Source 2](https://www.arcgis.com/sharing/rest/content/items/7fe0801fbf6147cb8053050316f15631?f=json)
-
+> **Sources and reuse** · Contains Open Data licensed under the GIS Open Data Licence. The Royal National Lifeboat Institution supplies the launch and station data. The study includes station attributes, an estimated point for Chiswick and aggregate launch results. No individual launch records are included. CC BY 4.0 covers Tristan Hotham’s original contributions where he holds the rights. Source material keeps its own terms. Original code is under MIT. See [LICENCES.md](LICENCES.md). [Launch terms](https://www.arcgis.com/home/item.html?id=7fe0801fbf6147cb8053050316f15631) · [Station terms](https://www.arcgis.com/home/item.html?id=7dad2e58254345c08dfde737ec348166)
 
 Distance, timing and station workload in 45,673 RNLI lifeboat launches, 2021 to 2025, from 238 stations in the UK, Ireland, the Isle of Man and the Channel Islands.
 
@@ -41,7 +34,7 @@ Code and data: https://github.com/Tristan-Hotham/lifeboat-launches
 | `data/monthly_counts.csv`, `data/hourly_counts.csv`, `data/casualty_types_by_year.csv` | Counts by month and group, hour and group or boat, casualty type and year. |
 | `data/models.csv` | Every model coefficient (main and checks). |
 | `data/results.json` | Every number quoted on the page, in the paper, blog, collage and post. |
-| `data/site.json` | Page data (aggregates only). |
+| `data/site.json` | Map cells, coastline and station attributes with aggregate results. |
 | `code/` | Numbered pipeline, templates, `qa.js`. |
 | `release/` | Paper (`paper/`, with `cover_note.md`), blog post and figures (`blog/`), Zenodo files (`zenodo/`). |
 | `reddit/` | Collage, looping GIF, `collage.py` and post text. |
@@ -72,7 +65,7 @@ node code/qa.js                # screenshots
 
 ## Sources and licences
 
-- RNLI Returns of Service and RNLI Lifeboat Station Locations, RNLI open data portal, retrieved in 2026. See the GIS Open Data Licence below.
+- Contains Open Data licensed under the GIS Open Data Licence. Royal National Lifeboat Institution, 2026. [Return of Service](https://www.arcgis.com/home/item.html?id=7fe0801fbf6147cb8053050316f15631) and [Lifeboat Station Locations](https://www.arcgis.com/home/item.html?id=7dad2e58254345c08dfde737ec348166). See LICENCES.md for station fields, results and the Chiswick estimate.
 - Natural Earth coastlines (public domain). Base map: OpenFreeMap, OpenStreetMap contributors (ODbL). MapLibre GL JS (BSD 3-Clause).
 See the source terms and reuse notice above.
 
@@ -81,3 +74,4 @@ See the source terms and reuse notice above.
 Hotham, T. (2026). Where the Lifeboats Go: Distance, Timing and Station Workload in RNLI Lifeboat Launches, 2021 to 2025. Zenodo. https://doi.org/10.5281/zenodo.24104520
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+

@@ -8,8 +8,26 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-Text, figures and the paper: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
-Derived data (data/): aggregate counts and model results, CC BY 4.0. They are derived from the RNLI Returns of Service and RNLI Lifeboat Station Locations (RNLI open data portal), which are published under the RNLI's own open data licence (bespoke; non-transferable, not sub-licensable, revocable, and not allowing changes to the datasets' content). The RNLI's terms apply to the underlying records, which are not redistributed here; obtain them from the RNLI open data portal. The CC BY 4.0 licence covers the author's aggregate counts and model results only, not the RNLI records themselves. Coastlines: Natural Earth (public domain).
+# Where the Lifeboats Go · Sources and reuse
+
+Contains Open Data licensed under the GIS Open Data Licence. The Royal National Lifeboat Institution supplies the launch and station data. The study includes station attributes, an estimated point for Chiswick and aggregate launch results. No individual launch records are included.
+
+CC BY 4.0 covers Tristan Hotham’s original contributions where he holds the rights. Source material keeps its own terms. Original code is under MIT. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Source and credit
 
 Contains Open Data licensed under the GIS Open Data Licence
-https://www.arcgis.com/home/item.html?id=7fe0801fbf6147cb8053050316f15631
+
+Royal National Lifeboat Institution (RNLI), [Return of Service, 2021–2025](https://www.arcgis.com/home/item.html?id=7fe0801fbf6147cb8053050316f15631) and [Lifeboat Station Locations](https://www.arcgis.com/home/item.html?id=7dad2e58254345c08dfde737ec348166), accessed in 2026. Both item pages include the terms. Retain the credit and link with downloads and figures. The RNLI licence allows specified copying, presentation and combination with other information. It is revocable, non-transferable and does not permit sublicensing or changes to the source content. Reusers must consult the terms directly. The RNLI does not endorse this analysis.
+
+## How to read the results
+
+- In stations.csv, the station name, type, region, division, country, county, position, assets and URL describe 238 RNLI stations. Coordinates are displayed to four decimal places. The study added the join key and calculated the workload and coast measures. The corresponding display fields also appear in data/site.json.
+- The additional Chiswick row is the author’s reconstruction. Its plotted coordinates are the median position of located launches, not a surveyed station. The Clogherhead link reflects the archived table. The [current page](https://rnli.org/find-my-nearest/lifeboat-stations/clogherhead-lifeboat-station) has different spelling.
+- The 45,673 launches analysed exclude nine training launches. The longitude sign decisions and exclusions described in NOTES.md are analytical choices. The counts, maps and models are independent analysis. Use the RNLI portal for source data. Natural Earth coastlines are public domain.
+
+## Study
+
+Tristan Hotham (2026). Where the Lifeboats Go. [Study record](https://doi.org/10.5281/zenodo.24104519). [Interactive version](https://maps.tristanhotham.com/lifeboat-launches/). Source review dated 16 December 2026.
+
+Third-party source terms apply independently. Read LICENCES.md before redistributing.
