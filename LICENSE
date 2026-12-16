@@ -10,3 +10,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 Text, figures and the paper: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
 Derived data (data/): aggregate counts and model results, CC BY 4.0. They are derived from the RNLI Returns of Service and RNLI Lifeboat Station Locations (RNLI open data portal), which are published under the RNLI's own open data licence (bespoke; non-transferable, not sub-licensable, revocable, and not allowing changes to the datasets' content). The RNLI's terms apply to the underlying records, which are not redistributed here; obtain them from the RNLI open data portal. The CC BY 4.0 licence covers the author's aggregate counts and model results only, not the RNLI records themselves. Coastlines: Natural Earth (public domain).
+
+Contains Open Data licensed under the GIS Open Data Licence
+https://www.arcgis.com/home/item.html?id=7fe0801fbf6147cb8053050316f15631

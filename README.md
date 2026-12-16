@@ -1,5 +1,14 @@
 # Where the lifeboats go
 
+> **Data sources and reuse**
+>
+> Contains Open Data licensed under the GIS Open Data Licence. The Royal National Lifeboat Institution supplies the launch and station records under its own terms. The study counts launches and reports model estimates. Its analysis excludes nine training launches from 45,682 records, adjusts 135 longitude signs and omits 23 implausible positions from mapping and distance calculations. These analytical decisions are the author’s. Obtain the source records directly from the RNLI.
+>
+> The CC BY 4.0 licence covers the author’s original contributions only, to the extent the author holds the rights. Third-party material keeps its own terms. The author’s original code is available under MIT.
+>
+> [Source 1](https://www.arcgis.com/home/item.html?id=7fe0801fbf6147cb8053050316f15631) · [Source 2](https://www.arcgis.com/sharing/rest/content/items/7fe0801fbf6147cb8053050316f15631?f=json)
+
+
 Distance, timing and station workload in 45,673 RNLI lifeboat launches, 2021 to 2025, from 238 stations in the UK, Ireland, the Isle of Man and the Channel Islands.
 
 By Dr Tristan Hotham, Independent researcher, 2026.
@@ -63,9 +72,9 @@ node code/qa.js                # screenshots
 
 ## Sources and licences
 
-- RNLI Returns of Service and RNLI Lifeboat Station Locations, RNLI open data portal (data-rnli.opendata.arcgis.com), retrieved 2026, under the RNLI's own open data licence. That licence is bespoke (adapted from the Open Government Licence); as published it is non-transferable, not sub-licensable and revocable, and it does not allow changes to the content of the datasets (clauses 1.2 and 1.3, as described by Boswarva 2018). The current licence text on the portal could not be retrieved for this release, so the release follows those terms: the launch records are not redistributed, and the data files are aggregates (counts by station, month, hour, casualty type and year, and 1 km grid square) and model results derived from them. Anyone wishing to rerun the pipeline should download the records from the portal and accept its terms there. (The Lifeboat Station Locations dataset is also listed on data.gov.ie under CC BY 4.0.)
+- RNLI Returns of Service and RNLI Lifeboat Station Locations, RNLI open data portal, retrieved in 2026. See the GIS Open Data Licence below.
 - Natural Earth coastlines (public domain). Base map: OpenFreeMap, OpenStreetMap contributors (ODbL). MapLibre GL JS (BSD 3-Clause).
-- Text, figures and aggregate data CC BY 4.0; code MIT (see `LICENSE`).
+See the source terms and reuse notice above.
 
 ## Citation
 
